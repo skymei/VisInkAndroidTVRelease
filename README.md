@@ -35,6 +35,7 @@
   <a href="#功能一览">功能一览</a> ·
   <a href="#媒体格式">媒体格式</a> ·
   <a href="#安装指南">安装指南</a> ·
+  <a href="docs/DEEP_LINKS.md">Deep Link 指南（2.0.0+）</a> ·
   <a href="#运行环境">运行环境</a> ·
   <a href="#反馈">反馈</a>
 </p>

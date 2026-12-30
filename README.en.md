@@ -29,6 +29,7 @@
   <a href="#features">Features</a> ·
   <a href="#media-formats">Media Formats</a> ·
   <a href="#installation">Installation</a> ·
+  <a href="docs/DEEP_LINKS.md">Deep Links (2.0.0+, Chinese)</a> ·
   <a href="#requirements">Requirements</a> ·
   <a href="#feedback">Feedback</a>
 </p>
